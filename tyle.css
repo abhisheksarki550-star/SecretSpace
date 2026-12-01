@@ -1,0 +1,46 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#100b20">
+<title>SecretSpace - Speak Freely</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+  <h2>✦ SecretSpace</h2>
+  <button id="language">हिन्दी</button>
+</header>
+
+<main>
+<section class="hero">
+  <p>YOUR PRIVATE CORNER OF THE INTERNET</p>
+  <h1>Your thoughts.<br><span>Your space.</span></h1>
+  <p>Share your feelings. Stay anonymous.</p>
+</section>
+
+<section class="composer">
+  <h2>Write anonymously</h2>
+  <textarea id="confession" maxlength="1500" placeholder="What's on your mind?"></textarea>
+  <button id="submit">Submit confession ↗</button>
+  <p id="message">Your confession will need approval before appearing publicly.</p>
+</section>
+
+<section class="feed">
+  <h2>Community confessions</h2>
+  <div id="posts">
+    <p>No confessions yet. Be the first to share!</p>
+  </div>
+</section>
+</main>
+
+<footer>
+© 2026 SecretSpace · Speak freely, stay anonymous.
+</footer>
+
+<script src="app.js"></script>
+</body>
+</html>
