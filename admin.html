@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#100b20">
+  <title>SecretSpace — Admin review</title>
+  <link rel="stylesheet" href="style.css">
+  <style>
+    .admin-wrap{max-width:820px;margin:48px auto;padding:0 18px 60px}.admin-card{background:#fff;border:1px solid #e8e3ef;border-radius:18px;padding:22px;margin:18px 0;color:#211a2c}.admin-card p{white-space:pre-wrap;overflow-wrap:anywhere}.admin-actions{display:flex;gap:10px;flex-wrap:wrap}.admin-actions button{border:0;border-radius:10px;padding:11px 16px;font-weight:700;cursor:pointer}.approve{background:#d9f5e5;color:#14532d}.reject{background:#fee2e2;color:#991b1b}.admin-muted{color:#756d80;font-size:14px}.admin-login{max-width:460px}.admin-login input{width:100%;padding:13px;border:1px solid #d8d0e2;border-radius:10px;margin:12px 0}.admin-login button{padding:12px 18px;border:0;border-radius:10px;background:#6d42a5;color:white;font-weight:700}.admin-hidden{display:none}.admin-head{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap}
+  </style>
+</head>
+<body>
+  <header class="topbar"><a class="brand" href="index.html"><span class="brand-mark">✦</span> SecretSpace</a><a href="index.html">← Public website</a></header>
+  <main class="admin-wrap">
+    <div class="section-kicker">PRIVATE MODERATION</div>
+    <h1>Admin review panel</h1>
+    <p class="admin-muted">Only the authorized admin email can review submissions. Approving makes content public.</p>
+    <section id="loginBox" class="admin-card admin-login">
+      <h2>Admin sign in</h2>
+      <p>Enter your authorized email. We’ll send a secure sign-in link.</p>
+      <form id="loginForm"><input id="email" type="email" value="abhisheksarki550@gmail.com" autocomplete="email" required><button type="submit">Send sign-in link</button></form>
+      <p id="loginMessage" class="admin-muted" role="status"></p>
+    </section>
+    <section id="dashboard" class="admin-hidden">
+      <div class="admin-head"><p id="signedInAs" class="admin-muted"></p><button id="signOut" type="button">Sign out</button></div>
+      <div class="admin-head"><h2>Pending confessions</h2><button id="refresh" type="button">Refresh</button></div>
+      <div id="confessions"></div>
+      <h2>Pending comments</h2><div id="comments"></div>
+      <p id="panelMessage" class="admin-muted" role="status"></p>
+    </section>
+  </main>
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+  <script src="admin.js"></script>
+</body>
+</html>
