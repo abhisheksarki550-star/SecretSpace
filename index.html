@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#100b20">
+  <meta name="description" content="A calm, anonymous space to share what is on your mind.">
+  <title>SecretSpace — Speak freely</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="#" aria-label="SecretSpace home"><span class="brand-mark">✦</span> SecretSpace</a>
+    <button class="lang-button" id="languageButton" type="button">हिन्दी</button>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="eyebrow" data-i18n="eyebrow">A LITTLE SPACE TO LET IT OUT</div>
+      <h1 data-i18n="headline">Your thoughts.<br><span>Your space.</span></h1>
+      <p data-i18n="intro">Share what’s on your mind. No name needed.</p>
+      <a class="scroll-link" href="#write" data-i18n="shareLink">Share anonymously ↓</a>
+    </section>
+
+    <section class="panel composer" id="write">
+      <div class="section-kicker" data-i18n="privateCorner">YOUR PRIVATE CORNER</div>
+      <h2 data-i18n="writeTitle">Let it out.</h2>
+      <p class="muted" data-i18n="writeHelp">The things you can’t say out loud can live here.</p>
+      <form id="confessionForm">
+        <label class="sr-only" for="confession" data-i18n="yourConfession">Your confession</label>
+        <textarea id="confession" maxlength="1500" required placeholder="Type your confession here..." data-i18n-placeholder="placeholder"></textarea>
+        <div class="form-bottom">
+          <span class="counter" id="counter">0 / 1500</span>
+          <button class="primary-button" type="submit"><span data-i18n="postButton">Post confession</span> <span aria-hidden="true">↗</span></button>
+        </div>
+      </form>
+      <p class="notice" id="statusMessage" role="status" data-i18n="localNotice">Prototype mode: posts are saved only in this browser on this device.</p>
+    </section>
+
+    <section class="community" id="community">
+      <div class="community-heading">
+        <div><div class="section-kicker" data-i18n="communityLabel">YOU ARE NOT ALONE</div><h2 data-i18n="communityTitle">Community confessions</h2></div>
+        <span class="count" id="postCount">0 posts</span>
+      </div>
+      <div id="posts" class="posts" aria-live="polite"></div>
+      <p class="empty-state" id="emptyState" data-i18n="empty">It’s quiet here for now. Be the first to share.</p>
+    </section>
+  </main>
+
+  <footer><span>✦ SecretSpace</span><span data-i18n="footer">Speak freely. Treat each other kindly.</span></footer>
+  <script src="app.js"></script>
+</body>
+</html>
